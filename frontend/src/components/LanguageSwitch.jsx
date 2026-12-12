@@ -4,7 +4,8 @@ import gsap from "gsap";
 
 const LANGS = [
   { code: "en", label: "English", short: "EN", flag: "🇬🇧" },
-  { code: "hy", label: "Հայերեն", short: "ՀԱՅ", flag: "🇦🇲" },
+  { code: "hy", label: "Հայերեն", short: "ՀԱՅ", flag: "🇦🇲" }
+  { code: "ру", label: "Русский", short: "РУС", flag: "🇷🇺" },,
 ];
 
 export default function LanguageSwitch({ className = "", align = "right" }) {
